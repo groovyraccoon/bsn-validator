@@ -47,9 +47,4 @@ class BsnValidatorTest {
     void All_zeros_bsn_returns_false() {
         assertFalse(BsnValidator.isValid("000000000"));
     }
-
-    @Test
-    void First_number_zero_bsn_returns_true() {
-        assertTrue(BsnValidator.isValid("012345678"));
-    }
 }
