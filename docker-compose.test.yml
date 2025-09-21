@@ -1,0 +1,11 @@
+version: "3.8"
+
+services:
+  bsn-validator:
+    image: bsn-validator:test
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: bsn-validator-test
+    ports:
+      - "8082:8080"
