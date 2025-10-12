@@ -1,0 +1,28 @@
+must be 
+
+constructive
+
+critical/professional
+objective
+actionable
+checks for principples/conventions
+
+check readibillity
+
+have a conversation/inline comments
+
+Test coverage
+
+check if tests pass
+
+check for vulnerabilities
+
+code review:
+
+BsnValidator is very readibly and straightforward
+
+testcases could use more edgecases
+
+tests do pass
+
+remove unused methods eg: ValidationResponse isValid()
