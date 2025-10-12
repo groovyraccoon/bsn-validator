@@ -1,0 +1,11 @@
+[33mea7b297[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m)[m Add initial CI/CD pipeline and Docker setup for BSN validator
+[33mf9a263f[m feat: add HTML/JS/CSS interface for BSN validation
+[33m97e0633[m Revert "remove REST API, controller, and tests because it wasn't needed"
+[33m79bedf2[m remove REST API, controller, and tests because it wasn't needed
+[33ma0af8ef[m Add ValidationResponse and implement BsnValidatorController
+[33mff3de9b[m Add BsnValidatorController tests first
+[33m75e67a6[m Implement BsnValidator to pass all unit tests
+[33mde4376b[m BSNValidator unit tests for valid BSN, invalid BSN, and edge cases
+[33mbf1a79d[m Merge branch 'main' of https://gitlab.fdmci.hva.nl/se-specialization-25-26-semester-1/tse2/carmen-patrus/2-dutch-burger-service-number
+[33m9a4dc11[m initial Spring Boot project setup
+[33m297c231[m Initial commit
