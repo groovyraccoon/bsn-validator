@@ -2,6 +2,7 @@ stages:
   - build
   - test
   - sonar
+  - deploy
 
 variables:
   MAVEN_OPTS: "-Dmaven.test.failure.ignore=true"
@@ -38,5 +39,12 @@ sonarqube:
     SONAR_TOKEN: "$SONAR_TOKEN"
   script:
     - sonar-scanner -Dsonar.projectKey=bsn_validator -Dsonar.sources=src -Dsonar.java.binaries=target/classes
+  only:
+    - main
+
+deploy:
+  stage: deploy
+  script:
+    - echo "Placeholder render deployment"
   only:
     - main
