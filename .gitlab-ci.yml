@@ -53,7 +53,8 @@ deploy_dev:
     - apk add --no-cache openssh-client
     - DEPLOY_USER_REAL=${DEPLOY_USER:0:7}
   script:
-    - sftp -o StrictHostKeyChecking=no $DEPLOY_USER_REAL@$DEPLOY_HOST <<EOF
+    - |
+      sftp -o StrictHostKeyChecking=no $DEPLOY_USER_REAL@$DEPLOY_HOST <<EOF
       cd /home/$DEPLOY_USER_REAL/dev
       put target/bsn-validator-0.0.1-SNAPSHOT.jar
       bye
@@ -72,7 +73,8 @@ deploy_acc:
     - apk add --no-cache openssh-client
     - DEPLOY_USER_REAL=${DEPLOY_USER:0:7}
   script:
-    - sftp -o StrictHostKeyChecking=no $DEPLOY_USER_REAL@$DEPLOY_HOST <<EOF
+    - |
+      sftp -o StrictHostKeyChecking=no $DEPLOY_USER_REAL@$DEPLOY_HOST <<EOF
       cd /home/$DEPLOY_USER_REAL/acc
       put target/bsn-validator-0.0.1-SNAPSHOT.jar
       bye
@@ -92,7 +94,8 @@ deploy_prod:
     - apk add --no-cache openssh-client
     - DEPLOY_USER_REAL=${DEPLOY_USER:0:7}
   script:
-    - sftp -o StrictHostKeyChecking=no $DEPLOY_USER_REAL@$DEPLOY_HOST <<EOF
+    - |
+      sftp -o StrictHostKeyChecking=no $DEPLOY_USER_REAL@$DEPLOY_HOST <<EOF
       cd /home/$DEPLOY_USER_REAL/prod
       put target/bsn-validator-0.0.1-SNAPSHOT.jar
       bye
